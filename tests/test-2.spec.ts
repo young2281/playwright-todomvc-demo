@@ -23,6 +23,6 @@ test("test", async ({ page }) => {
     .check();
   await page.getByRole("link", { name: "Completed" }).click();
 
-  // 통과하는 테스트
-  await expect(page.getByTestId("todo-title")).toHaveText(["write slides"]);
+  // 실패하는 테스트
+  await expect(page.getByTestId("todo-title")).toHaveText(["record demo"]);
 });

@@ -24,5 +24,5 @@ test("test", async ({ page }) => {
   await page.getByRole("link", { name: "Completed" }).click();
 
   // 실패하는 테스트
-  await expect(page.getByTestId("todo-title")).toHaveText(["record demo"]);
+  await expect(page.getByTestId("todo-title")).toHaveText(["write slides"]);
 });
